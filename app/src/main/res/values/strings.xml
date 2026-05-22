@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Connective</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="home_title">Home</string>
+    <string name="search_title">Search</string>
+    <string name="add_post_title">Add Post</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="profile_title">Profile</string>
+
+    <!-- Profile Fragment Strings -->
+    <string name="username">Username</string>
+    <string name="zero">0</string>
+    <string name="posts">Posts</string>
+    <string name="followers">Followers</string>
+    <string name="following">Following</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="full_name">Full Name</string>
+    <string name="bio">Bio</string>
+    <string name="options_icon">Options icon</string>
+    <string name="profile_image">Profile image</string>
+    <string name="grid_view">Grid View</string>
+    <string name="save_button">Save</string>
+    <string name="logout">Logout</string>
+    <string name="delete_account">Delete Account</string>
+    <string name="change_profile">Change Profile</string>
+    <string name="close_profile">Close Profile</string>
+    <string name="save_profile_info">Save Profile Info</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="login_text">Login</string>
+    <string name="signup_text">Don\'t have an account? Sign Up</string>
+    <string name="logo_desc">App Logo</string>
+    <string name="signin_link_text">Already have an account? Sign In</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="username_hint">Username</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="login_redirect">Already have an account? Login</string>
+    <string name="user_name">User Name</string>
+    <string name="user_full_name">User Full Name</string>
+    <string name="follow">Follow</string>
+
+    <string name="search_hint">Search users...</string>
+    <string name="search_button_text">Search</string>
+
+
+    <string name="post_image">Post image</string>
+    <string name="like_button">Like button</string>
+    <string name="comment_button">Comment button</string>
+
+    <string name="likes_count">%1$d likes</string>
+    <string name="likes_text">%1$d likes</string>
+    <string name="comments_text">view all + %1$d comments</string>
+
+    <string name="comment">Comment</string>
+
+
+</resources>

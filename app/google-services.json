@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "790204751630",
+    "project_id": "connective-2a31b",
+    "storage_bucket": "connective-2a31b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:790204751630:android:22d233b44212c58883415f",
+        "android_client_info": {
+          "package_name": "com.example.connective"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnGWlusMI-adFvNNq1__89XukGSMoQ-B4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

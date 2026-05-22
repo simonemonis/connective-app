@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Existing path for general images -->
+    <external-files-path name="my_images" path="Pictures/" />
+
+    <!-- Dedicated path for uCrop cropped images -->
+    <external-files-path name="ucrop_images" path="Pictures/UCrop/" />
+
+    <!-- Optional: Allow caching in cache directory (Recommended for temporary files) -->
+    <cache-path name="ucrop_cache" path="ucrop/" />
+</paths>

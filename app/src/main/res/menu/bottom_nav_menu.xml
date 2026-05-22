@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/home"
+        android:title="@string/home_title" /> <!-- Use string resource -->
+
+    <item
+        android:id="@+id/searchFragment"
+        android:icon="@drawable/search"
+        android:title="@string/search_title" /> <!-- Use string resource -->
+
+    <item
+        android:id="@+id/addPostFragment"
+        android:icon="@drawable/add"
+        android:title="@string/add_post_title" /> <!-- Use string resource -->
+
+    <item
+        android:id="@+id/notificationsFragment"
+        android:icon="@drawable/heart"
+        android:title="@string/notifications_title" /> <!-- Use string resource -->
+
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/profile_icon"
+        android:title="@string/profile_title" /> <!-- Use string resource -->
+
+</menu>
